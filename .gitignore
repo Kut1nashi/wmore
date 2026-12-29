@@ -1,0 +1,11 @@
+# Build outputs
+/dist/
+*.exe
+*.out
+*.test
+
+# Local temp / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
